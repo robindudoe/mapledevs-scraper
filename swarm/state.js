@@ -16,7 +16,7 @@ window.SWARM_STATE = {
       "status": "Idle",
       "last_action": "Error: MISSING_API_KEY: Please set GOOGLE_API_KEY or GEMINI_API_KEY in your .env file.",
       "project": "Gaming News & Jobs",
-      "last_run": "2027-01-02T04:19:19.064Z"
+      "last_run": "2027-01-02T14:58:47.598Z"
     },
     "reviewer": {
       "status": "Idle",
